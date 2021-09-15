@@ -2,4 +2,4 @@ Welcome to the ml-handler wiki!
 
 Project structure.
 
-![diagram](https://ibb.co/Jr9p3QN)
+![diagram](https://i.ibb.co/NWMNTSX/ml-handler-uml-drawio.png)
